@@ -1,0 +1,93 @@
+{
+  "id": "sun-ponutaccount",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@ponutaccount Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_ae67224596d2",
+    "display_name": "ponutaccount",
+    "user_id": "@ponutaccount",
+    "description": "Community Archive-derived proof-of-search sun for @ponutaccount.",
+    "document_count": 3,
+    "word_count": 48,
+    "active_days": 2,
+    "emissions": [
+      "Misogyny",
+      "Liking",
+      "Erotic",
+      "Art",
+      "Based",
+      "Reasons"
+    ],
+    "generated_at": "2026-06-27T16:58:53.291790+00:00",
+    "color": "#f59e0b",
+    "mass": 3.892
+  },
+  "planets": [
+    {
+      "id": "planet_fde62ec4292e",
+      "name": "Misogyny",
+      "summary": "Archive cluster around misogyny: 3 posts; 3 quote-backed receipts pinned.",
+      "top_terms": [
+        "misogyny",
+        "liking",
+        "erotic",
+        "art",
+        "based"
+      ],
+      "artifacts": [
+        {
+          "id": "art_af69e0d1c856",
+          "title": "Misogyny receipt from 2026-01-11",
+          "excerpt": "I also considered \"no, people's reasons for liking erotic art are based in misogyny. People's reasons for disliking it are cringe in misogyny.\"",
+          "source_document_id": "2010175876466667803",
+          "timestamp": "2026-01-11T02:24:10+00:00",
+          "url": "https://x.com/ponutaccount/status/2010175876466667803",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: misogyny, liking, erotic, art."
+        },
+        {
+          "id": "art_fedb5322bcf0",
+          "title": "Misogyny receipt from 2025-12-26",
+          "excerpt": "@Dehumaneyezer In a curious coincidence, most people's reasoning for liking/producing erotic art are also fundamentally based in misogyny.",
+          "source_document_id": "2004386127843848507",
+          "timestamp": "2025-12-26T02:57:47+00:00",
+          "url": "https://x.com/ponutaccount/status/2004386127843848507",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: misogyny, liking, erotic, art."
+        },
+        {
+          "id": "art_70290044d2a9",
+          "title": "Misogyny receipt from 2026-01-11",
+          "excerpt": "@spectrumTwelve have you read One-Punch Man (webcomic)",
+          "source_document_id": "2010154647978488200",
+          "timestamp": "2026-01-11T00:59:49+00:00",
+          "url": "https://x.com/ponutaccount/status/2010154647978488200",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: misogyny, liking, erotic, art."
+        }
+      ],
+      "artifact_count": 3,
+      "receipt_id": "rcpt_45a87fe19e5b",
+      "proof_score": 0.489,
+      "mass": 11.675,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
